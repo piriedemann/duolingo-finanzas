@@ -18205,6 +18205,106 @@
    "explain": "Se menciona lo contrario: pesan mucho más las relaciones y pasarlo bien en el día a día que los grandes objetivos materiales."
   }
  ],
+ "225": [
+  {
+   "type": "concept",
+   "title": "Las ideas valen 1, ejecutarlas vale 100",
+   "body": "En el episodio se plantea una regla simple: **la idea vale 1 punto, diseñarla vale 10 y ejecutarla vale 100**. El valor no está en que se te ocurra algo genial, sino en llevarlo a destino. Y para eso se necesita disciplina, intención y conectar con gente que te ayude a salir de la hoja en blanco.",
+   "emoji": "🚀"
+  },
+  {
+   "type": "mc",
+   "prompt": "Según la escala que se plantea al inicio del episodio, ¿qué etapa vale 100 puntos?",
+   "options": [
+    "Tener la idea",
+    "Diseñar la idea",
+    "Ejecutar la idea",
+    "Contarle la idea a alguien"
+   ],
+   "answer": 2,
+   "explain": "Muchas ideas mueren en la cabeza o en el papel; lo escaso —y por eso lo valioso— es el trabajo sostenido de hacerlas realidad."
+  },
+  {
+   "type": "match",
+   "prompt": "Une cada referencia mencionada en el episodio con su idea",
+   "pairs": [
+    [
+     "Douglas North",
+     "Las instituciones son las reglas del juego"
+    ],
+    [
+     "Schumpeter",
+     "Destrucción creativa"
+    ],
+    [
+     "Matt Ridley",
+     "El optimista racional"
+    ],
+    [
+     "Sahil Bloom",
+     "Los cinco tipos de riqueza"
+    ]
+   ]
+  },
+  {
+   "type": "tf",
+   "statement": "En el episodio se dice que la gente común puede creer que 'la renta fija es fija', cuando en realidad no lo es.",
+   "answer": true,
+   "explain": "Ese ejemplo se usa para mostrar que quienes saben de finanzas tienen el deber de explicar en simple, sin hablar 'en chino'."
+  },
+  {
+   "type": "order",
+   "prompt": "Ordena las etapas de una idea según el valor que se les asigna en el episodio, de menor a mayor",
+   "items": [
+    "Se te ocurre la idea (1 punto)",
+    "La diseñas (10 puntos)",
+    "La ejecutas (100 puntos)"
+   ],
+   "explain": "La escala ayuda a bajarle el pedestal a la 'idea del millón de dólares' y ponerle valor al trabajo de ejecución."
+  },
+  {
+   "type": "fill",
+   "sentence": "Para enfrentar la incertidumbre, Ernesto propone educar primero ___: disciplina, autoconocimiento, pensamiento crítico y adaptabilidad.",
+   "options": [
+    "competencias durables",
+    "conocimientos técnicos de moda",
+    "habilidades de oratoria",
+    "contactos influyentes"
+   ],
+   "answer": 0,
+   "explain": "Los contenidos específicos se actualizan; las competencias de base son las que te permiten reaprender cuando cambia el escenario."
+  },
+  {
+   "type": "mc",
+   "prompt": "¿Por qué, según el episodio, tendemos a resistirnos a los cambios tipo destrucción creativa?",
+   "options": [
+    "Porque los beneficios de largo plazo nunca llegan",
+    "Porque los costos de corto plazo tienen nombre y apellido y los beneficios futuros no se ven",
+    "Porque las nuevas tecnologías siempre destruyen más empleo del que crean",
+    "Porque el Estado nunca interviene"
+   ],
+   "answer": 1,
+   "explain": "Es un sesgo de visibilidad: vemos al amigo que perdió la pega, pero no a los millones que vivirán mejor después."
+  },
+  {
+   "type": "mc",
+   "prompt": "En el episodio se cuenta que alguien de la comunidad recibe un bono y dice que lo destinará a su APV, mientras sus compañeros le dicen que se lo gaste. ¿Qué punto se saca de ahí?",
+   "options": [
+    "Que hacer APV siempre rinde más que viajar",
+    "Que la diferencia está en tener convicción y un plan propio desde el cual operar",
+    "Que hay que esconderle las decisiones financieras a los compañeros",
+    "Que los bonos conviene no recibirlos"
+   ],
+   "answer": 1,
+   "explain": "Lo que distingue a esa persona no es la rentabilidad del instrumento, sino tener claro su proyecto de vida y actuar en consecuencia."
+  },
+  {
+   "type": "tf",
+   "statement": "La conclusión del episodio es que el éxito se mide básicamente por el patrimonio y la plata invertida.",
+   "answer": false,
+   "explain": "Se cita 'Los cinco tipos de riqueza' justamente para recordar que la salud física, mental y social pesan tanto o más que el dinero."
+  }
+ ],
  "x-la-certificacion-que-nadie-tiene-en-chile-y-por-que-la-quier": [
   {
    "type": "concept",
