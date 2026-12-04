@@ -3486,5 +3486,22 @@
   ],
   "category": "mentalidad",
   "confidence": "high"
+ },
+ {
+  "number": 226,
+  "title": "Termómetro de la IA: ¿está cara?, según Howard Marks",
+  "guest": null,
+  "date": "2026-12-01",
+  "summary": "Pablo y Francisco comentan el memo de Howard Marks \"Un hombre común piensa sobre la IA\" y lo usan como termómetro para responder si la IA está cara, si es burbuja y cómo (o si) conviene invertir en ella. Discuten lo difícil que es acertar una tesis de inversión, la cadena de valor del ecosistema IA (energía, chips, data centers, modelos, aplicaciones) y por qué, con índices tan concentrados, ya estamos expuestos sin quererlo. Cierran con la base previa a cualquier apuesta: checklist financiero, referencias de retorno y preguntas de riesgo.",
+  "takeaways": [
+   "Antes de pensar si inviertes en IA, revisa tu base: deudas caras, tasa de ahorro, fondo de emergencia, APV diversificado y seguro catastrófico. Eso te saca la mayor parte de la incertidumbre.",
+   "Esperar a que \"se aclare el panorama\" es una receta para la inacción: el precio a pagar por la certeza al invertir es demasiado caro, porque cuando todo esté claro ya estará carísimo.",
+   "Si tienes AFP o fondos indexados ya estás muy expuesto a la IA, porque los índices se concentraron en esas empresas: revisa si una inversión nueva amplifica ese riesgo o lo diversifica.",
+   "Ordena el ecosistema IA por capas (energía, chips, data centers, modelos, aplicaciones): mientras más cerca del usuario final, más fácil es cambiarse de proveedor y más incierto el negocio.",
+   "Usa referencias: acciones diversificadas rentan en promedio cerca de 10% anual a largo plazo. Si te ofrecen 15-20% \"asegurado\", enciende las alertas.",
+   "Deja el 90-95% del patrimonio en cosas aburridas y bien diversificadas; si quieres apostar a una tesis específica, hazlo con una porción chica que puedas perder."
+  ],
+  "category": "inversion",
+  "confidence": "high"
  }
 ]

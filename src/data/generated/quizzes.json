@@ -18305,6 +18305,108 @@
    "explain": "Se cita 'Los cinco tipos de riqueza' justamente para recordar que la salud física, mental y social pesan tanto o más que el dinero."
   }
  ],
+ "226": [
+  {
+   "type": "concept",
+   "title": "El termómetro de la IA",
+   "body": "Howard Marks plantea que acertar una inversión exige predecir bien **la economía, la industria, la empresa y el mercado**. Con la IA se suman variables aún más inciertas: evolución de la tecnología, demanda de cómputo, estructura competitiva, quiénes se benefician, financiamiento y timing. La conclusión del episodio no es \"no inviertas\", sino **construir una base sólida y decidir cuánto riesgo asumes**.",
+   "emoji": "🌡️"
+  },
+  {
+   "type": "mc",
+   "prompt": "Si tienes 60% de probabilidad de acertar en cada uno de los cuatro bloques (economía, industria, empresa y mercado) y son independientes, ¿qué probabilidad tiene tu tesis completa de ser correcta?",
+   "options": [
+    "Alrededor de 60%",
+    "Alrededor de 13%",
+    "Alrededor de 40%",
+    "Alrededor de 90%"
+   ],
+   "answer": 1,
+   "explain": "Las probabilidades se multiplican entre sí: acertar varias cosas seguidas es mucho más difícil que acertar una sola, aunque seas mejor que el promedio en cada una."
+  },
+  {
+   "type": "fill",
+   "sentence": "Marks cierra el memo diciendo que el precio a pagar por la ___ al invertir es demasiado caro.",
+   "options": [
+    "certeza",
+    "liquidez",
+    "diversificación",
+    "volatilidad"
+   ],
+   "answer": 0,
+   "explain": "Cuando todo el panorama se ve despejado, ese optimismo ya está incorporado en los precios y el retorno futuro esperado es menor."
+  },
+  {
+   "type": "tf",
+   "statement": "Si solo tienes tu plata en la AFP y en fondos indexados globales, estás fuera del riesgo de la IA.",
+   "answer": false,
+   "explain": "Los índices se han concentrado mucho en las empresas ligadas a la IA, así que tu exposición existe aunque no la hayas elegido activamente."
+  },
+  {
+   "type": "order",
+   "prompt": "Ordena la cadena de valor del ecosistema IA, desde la base hasta lo más cercano al usuario",
+   "items": [
+    "Materias primas y energía",
+    "Chips y semiconductores",
+    "Data centers",
+    "Modelos / LLMs (Anthropic, OpenAI)",
+    "Aplicaciones y productos para el usuario final"
+   ],
+   "explain": "En el episodio se plantea que mientras más abajo en la cadena, más necesario e insustituible el insumo; más arriba, más fácil es que el cliente se cambie de proveedor."
+  },
+  {
+   "type": "match",
+   "prompt": "Une cada pregunta de Marks con lo que te ayuda a evaluar",
+   "pairs": [
+    [
+     "¿Cuántas cosas tienen que salir bien?",
+     "Qué tan frágil es tu tesis"
+    ],
+    [
+     "Si mis supuestos fallan, ¿cuánto pierdo?",
+     "El escenario de pérdida máxima"
+    ],
+    [
+     "¿Cuánto optimismo ya está en el precio?",
+     "Si estás pagando caro el futuro"
+    ],
+    [
+     "¿Diversifica o amplifica mi cartera?",
+     "El riesgo global de tu portafolio"
+    ]
+   ]
+  },
+  {
+   "type": "mc",
+   "prompt": "En el ejercicio del episodio con Anthropic: ventas de US$17.000 millones en un trimestre (US$68.000 millones al año), creciendo 40% anual por 5 años y con margen neto de 20%. ¿A qué utilidad llegaron para 2031?",
+   "options": [
+    "Unos US$7.000 millones",
+    "Unos US$70.000 millones",
+    "Unos US$350.000 millones",
+    "Unos US$120.000 millones"
+   ],
+   "answer": 1,
+   "explain": "Las ventas llegarían a unos US$350.000 millones y el 20% de margen deja cerca de US$70.000 millones; aun así, ese escenario optimista queda bajo el precio actual."
+  },
+  {
+   "type": "tf",
+   "statement": "Según el episodio, tener como referencia mental que las acciones diversificadas rentan cerca de 10% anual a largo plazo sirve para detectar ofertas poco realistas.",
+   "answer": true,
+   "explain": "Sin una referencia es imposible distinguir una promesa razonable de una que suena demasiado buena, como un \"15-20% anual asegurado\"."
+  },
+  {
+   "type": "mc",
+   "prompt": "¿Cuál es la recomendación del episodio sobre cómo repartir el patrimonio si te tienta una apuesta específica en IA?",
+   "options": [
+    "Concentrar todo en la tesis que más convence",
+    "Dejar 90-95% en algo aburrido y diversificado, y apostar solo con una porción chica",
+    "Esperar sin invertir hasta que la burbuja reviente",
+    "Invertir solo en el eslabón más cercano al consumidor final"
+   ],
+   "answer": 1,
+   "explain": "Separar el núcleo aburrido de la parte \"entretenida\" te permite participar sin que un error destruya tu patrimonio."
+  }
+ ],
  "x-la-certificacion-que-nadie-tiene-en-chile-y-por-que-la-quier": [
   {
    "type": "concept",
