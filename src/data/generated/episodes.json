@@ -3503,5 +3503,23 @@
   ],
   "category": "inversion",
   "confidence": "high"
+ },
+ {
+  "number": 227,
+  "title": "Relatos Salvajes de Warren Buffett",
+  "guest": null,
+  "date": "2026-12-08",
+  "summary": "Capítulo especial dedicado a Warren Buffett tras su muerte: en vez de una biografía, el episodio recorre las historias más salvajes de su carrera como inversionista. Pasa por el origen textil de Berkshire Hathaway, su obsesión con las 'colillas de cigarro' de Benjamin Graham, el descubrimiento del float de las aseguradoras con GEICO, el escándalo de Salomon Brothers y su alianza con Kate Graham en el Washington Post. El hilo conductor es el interés compuesto, los incentivos alineados y una definición de riesgo muy distinta a la volatilidad.",
+  "takeaways": [
+   "El interés compuesto a largo plazo es brutal: $1.000 invertidos en Berkshire en 1965 serían ~70 millones de dólares, versus ~500.000 en el S&P 500; la diferencia es rentar 20% al año en vez de 10%.",
+   "Buffett partió con el 'value investing' de Benjamin Graham (comprar empresas baratas tipo colilla de cigarro) y luego, influido por Charlie Munger, pasó a comprar empresas increíbles a un precio razonable.",
+   "El verdadero motor de Berkshire fue el float de las aseguradoras: plata de las primas que llega hoy y se paga mucho después, y que Buffett invertía en otros negocios en vez de dejarla en instrumentos de bajo riesgo.",
+   "Los incentivos importan: en sus primeras sociedades no cobraba comisión fija, solo participaba sobre la rentabilidad por encima de cierto umbral, e incluso absorbía parte de las pérdidas.",
+   "Para Buffett y Munger riesgo no es volatilidad, sino que las cosas salgan mal de verdad: que te estafen o que la empresa quiebre. Por eso dijo que el riesgo de Salomon Brothers no valió el retorno.",
+   "Muchos de sus peores errores fueron por hacer cosas (comprar Berkshire por rabia, vender GEICO, meterse en Salomon); a veces lo mejor es dejar correr una buena inversión.",
+   "Leer y aprender era su trabajo: 4 o 5 horas al día leyendo reportes y una o dos horas al teléfono con Munger."
+  ],
+  "category": "inversion",
+  "confidence": "high"
  }
 ]

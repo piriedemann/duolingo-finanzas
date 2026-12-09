@@ -18407,6 +18407,114 @@
    "explain": "Separar el núcleo aburrido de la parte \"entretenida\" te permite participar sin que un error destruya tu patrimonio."
   }
  ],
+ "227": [
+  {
+   "type": "concept",
+   "title": "El poder de hacerlo bien por 60 años",
+   "body": "Buffett no ganó por un pelotazo, ganó por **tiempo × rentabilidad**. $1.000 invertidos en Berkshire Hathaway en 1965 llegaron a valer cerca de **70 millones de dólares**; los mismos $1.000 en el S&P 500 habrían llegado a unos **500.000**. La diferencia entre rentar 10% y 20% anual, sostenida por décadas, es el interés compuesto en estado puro.",
+   "emoji": "🏔️"
+  },
+  {
+   "type": "mc",
+   "prompt": "Según el episodio, ¿cuánto rentó aproximadamente Berkshire Hathaway al año desde 1965, comparado con el S&P 500?",
+   "options": [
+    "5% Berkshire vs 10% el S&P 500",
+    "20% Berkshire vs 10% el S&P 500",
+    "50% Berkshire vs 10% el S&P 500",
+    "20% Berkshire vs 19% el S&P 500"
+   ],
+   "answer": 1,
+   "explain": "Duplicar la rentabilidad anual no duplica el resultado final: lo multiplica muchísimas veces cuando hablamos de décadas."
+  },
+  {
+   "type": "concept",
+   "title": "Float: la maquinita secreta",
+   "body": "En una aseguradora tú pagas una **prima** hoy y la compañía quizás te paga recién en años más. Esa plata que queda 'durmiendo' se llama **float**. Las aseguradoras tradicionales la dejaban en cosas de bajo riesgo; Buffett la invirtió en empresas, y eso convirtió a Berkshire en una máquina de componer capital.",
+   "emoji": "🛡️"
+  },
+  {
+   "type": "fill",
+   "sentence": "El dinero de las primas que una aseguradora recibe hoy y recién pagará en el futuro se llama ___.",
+   "options": [
+    "float",
+    "spread",
+    "dividendo",
+    "prima bruta"
+   ],
+   "answer": 0,
+   "explain": "El float es, en la práctica, financiamiento barato: plata de otros que puedes invertir mientras no toca pagar siniestros."
+  },
+  {
+   "type": "tf",
+   "statement": "Para Buffett y Munger, el riesgo de una inversión se mide básicamente por cuánto se mueve el precio de la acción.",
+   "answer": false,
+   "explain": "Ellos definen riesgo como la posibilidad de perder de verdad —que la empresa quiebre o que te estafen—, no como la volatilidad del precio."
+  },
+  {
+   "type": "match",
+   "prompt": "Une cada historia del episodio con su protagonista o concepto",
+   "pairs": [
+    [
+     "Berkshire Hathaway",
+     "Empresa textil comprada por rabia tras un acuerdo roto"
+    ],
+    [
+     "GEICO",
+     "Aseguradora donde Buffett entendió el float"
+    ],
+    [
+     "Salomon Brothers",
+     "Escándalo de bonos del tesoro que casi lo hunde"
+    ],
+    [
+     "Washington Post",
+     "Kate Graham y la recompra de acciones"
+    ]
+   ]
+  },
+  {
+   "type": "order",
+   "prompt": "Ordena la historia de cómo Buffett terminó comprando Berkshire Hathaway",
+   "items": [
+    "Detecta que la acción vale $7,5 pero la empresa valdría ~$19 por sus activos",
+    "Compra acciones esperando venderlas en la recompra",
+    "Acuerda de palabra vender a $11,5 con Seabury Stanton",
+    "Recibe el papel que dice $11,375, un octavo menos de lo pactado",
+    "Furioso, decide comprar la empresa entera en vez de vender"
+   ],
+   "explain": "Él mismo la llamó su peor inversión: una decisión tomada con rabia, no con cabeza fría, le costó carísimo en el largo plazo."
+  },
+  {
+   "type": "mc",
+   "prompt": "¿Cómo cambió la filosofía de Buffett gracias a Charlie Munger?",
+   "options": [
+    "De invertir en acciones a invertir solo en bonos",
+    "De comprar empresas 'okay' a un precio increíble, a comprar empresas increíbles a un precio okay",
+    "De diversificar siempre a concentrar todo en una sola acción",
+    "De invertir a largo plazo a hacer trading diario"
+   ],
+   "answer": 1,
+   "explain": "Pasar de la 'colilla de cigarro' barata a negocios de calidad es lo que permite mantener una inversión décadas en vez de una última fumada."
+  },
+  {
+   "type": "tf",
+   "statement": "En sus primeras sociedades, Buffett cobraba una comisión fija por administrar la plata, pasara lo que pasara.",
+   "answer": true,
+   "explain": "Falso según el episodio: cobraba solo si superaba cierta rentabilidad e incluso devolvía parte de las pérdidas. Cuando quien administra tu plata gana solo si tú ganas, los incentivos están alineados."
+  },
+  {
+   "type": "mc",
+   "prompt": "Según el episodio, ¿qué tipo de errores le salieron más caros a Buffett?",
+   "options": [
+    "Los errores por hacer cosas: vender GEICO, asustarse, meterse en Salomon",
+    "Los errores por no diversificar lo suficiente",
+    "Los errores por no usar deuda para apalancarse",
+    "Los errores por invertir en empresas demasiado grandes"
+   ],
+   "answer": 0,
+   "explain": "Muchas veces la mejor decisión de inversión es no tocar nada y dejar que el tiempo trabaje."
+  }
+ ],
  "x-la-certificacion-que-nadie-tiene-en-chile-y-por-que-la-quier": [
   {
    "type": "concept",
