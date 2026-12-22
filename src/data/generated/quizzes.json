@@ -18515,6 +18515,215 @@
    "explain": "Muchas veces la mejor decisión de inversión es no tocar nada y dejar que el tiempo trabaje."
   }
  ],
+ "228": [
+  {
+   "type": "concept",
+   "title": "No todo es bullying, pero todo importa",
+   "body": "Según Andrea Henríquez, para hablar de **bullying** tienen que cumplirse dos condiciones: que la situación **se repita y se sostenga en el tiempo** y que exista **asimetría entre pares** (dos contra uno, popularidad, barreras de idioma o digitales). Si no se cumplen, igual puede haber maltrato o microagresiones graves: \"no todo lo que no es bullying no es grave\".",
+   "emoji": "🐦"
+  },
+  {
+   "type": "mc",
+   "prompt": "Dos compañeros de curso se molestan mutuamente, una vez, en un recreo. Según los criterios del episodio, ¿qué es?",
+   "options": [
+    "Bullying, porque hubo agresión",
+    "Un conflicto o hecho aislado, no bullying: no es sostenido en el tiempo ni hay asimetría",
+    "Bullying digital",
+    "No es nada, es solo una talla sin importancia"
+   ],
+   "answer": 1,
+   "explain": "La palabra bullying tiene implicancias legales y de protocolo; usarla para todo confunde. Igual, un conflicto mal resuelto con violencia merece atención."
+  },
+  {
+   "type": "tf",
+   "statement": "Si el colegio no hace nada, lo primero que conviene hacer es denunciar a la Superintendencia de Educación.",
+   "answer": false,
+   "explain": "En el episodio se plantea que el colegio es el primer aliado: tiene la información, el manejo del curso y la obligación legal de activar protocolos. La denuncia es lenta y puede trabar los canales de solución internos."
+  },
+  {
+   "type": "match",
+   "prompt": "Une cada una de las 4D con lo que significa",
+   "pairs": [
+    [
+     "Defender",
+     "Pararse al frente y decir 'eso no se hace, paren'"
+    ],
+    [
+     "Denunciar",
+     "Contarle a un adulto, porque el niño tiene información que el adulto no tiene"
+    ],
+    [
+     "Distraer",
+     "Cambiar el foco de la situación, como preguntar por la tarea en el grupo de WhatsApp"
+    ],
+    [
+     "Dar apoyo",
+     "Acercarse a la víctima, preguntarle cómo está o invitarla a trabajar en grupo"
+    ]
+   ]
+  },
+  {
+   "type": "fill",
+   "sentence": "Según la fundación, el ___ % de los casos se detiene en cuestión de segundos cuando interviene un par.",
+   "options": [
+    "35",
+    "60",
+    "85",
+    "100"
+   ],
+   "answer": 2,
+   "explain": "El compañero que está al lado ve lo que el adulto no ve y actúa más rápido; eso no reemplaza la responsabilidad del profesor ni de los papás."
+  },
+  {
+   "type": "order",
+   "prompt": "Ordena los pasos que recomienda el episodio cuando sospechas que a tu hijo lo están agrediendo en el colegio",
+   "items": [
+    "Informarte: leer el reglamento interno, el plan de convivencia y el protocolo del colegio",
+    "Ir a conversar con el colegio y preguntar si se activó el protocolo y cómo",
+    "Acordar medidas en conjunto con el colegio (por ejemplo, ir a la PDI en casos digitales)",
+    "Si ya agotaste esos canales, recurrir a la Superintendencia de Educación"
+   ],
+   "explain": "La idea es regular las expectativas de cada medida: la denuncia sirve para que las cosas mejoren a futuro, no suele frenar la agresión de hoy."
+  },
+  {
+   "type": "mc",
+   "prompt": "Según los datos del SIMCE que se mencionan, ¿qué pasa con los estudiantes expuestos constantemente a violencia en el colegio?",
+   "options": [
+    "Reportan hasta 19 puntos menos en la prueba de lenguaje",
+    "Rinden igual que el resto",
+    "Mejoran en matemáticas por la presión",
+    "No hay datos en Chile sobre esto"
+   ],
+   "answer": 0,
+   "explain": "La violencia atenta contra el fin último del colegio: enseñar. Por eso el clima escolar se mide y se puede consultar en los IDPS del SIMCE."
+  },
+  {
+   "type": "tf",
+   "statement": "En el episodio se plantea que el niño que agrede suele ser 'un demonio' y que poco se puede hacer con él.",
+   "answer": false,
+   "explain": "La idea es la contraria: nadie molesta porque sí. Es un niño aprendiendo a convivir que no está pudiendo resolver algo; hay que hacerlo parar y buscar el problema de fondo."
+  },
+  {
+   "type": "mc",
+   "prompt": "¿Cuál es, según Andrea, uno de los factores protectores más importantes y cuándo debe construirse?",
+   "options": [
+    "Un canal de comunicación abierto en la casa, construido antes de que ocurra la violencia",
+    "Cambiar al niño de colegio apenas pase algo",
+    "Revisarle el teléfono sin avisar",
+    "Pedirle al profesor que lo cuide en los recreos"
+   ],
+   "answer": 0,
+   "explain": "Preguntas abiertas y recíprocas —y también sobre su vida digital— hacen más probable que el niño cuente lo que le pasa cuando ya está inseguro o avergonzado."
+  }
+ ],
+ "229": [
+  {
+   "type": "concept",
+   "title": "Emprender es cosa de tiempo",
+   "body": "En el episodio se recuerda un estudio que mostraba que los ingenieros pasaban en promedio **3 años por trabajo en 8 trabajos**: a los 50 muchos quedarían fuera del sistema. La conclusión del invitado: **todos terminamos emprendiendo en algún minuto, la decisión es cuándo**. Y mientras antes te expones, menores son los costos y riesgos de intentarlo.",
+   "emoji": "🚀"
+  },
+  {
+   "type": "concept",
+   "title": "Signal vs. noise",
+   "body": "En Wharton, un compañero dijo que solo tenía **40 minutos** para un trabajo grupal… y el proyecto quedó mejor de lo esperado. Años después repitió la fórmula: una landing page que \"tomaba 4 días\" salió en 40 minutos. ¿Por qué? Estaban las funciones necesarias, el poder de decisión en la sala y **foco total**.",
+   "emoji": "⏱️"
+  },
+  {
+   "type": "mc",
+   "prompt": "Según el episodio, ¿qué tres condiciones hicieron posible hacer en 40 minutos algo que \"tomaba 4 días\"?",
+   "options": [
+    "Más presupuesto, más gente y más herramientas",
+    "Estaban las funciones requeridas, el poder de decisión en el grupo y foco total",
+    "Trabajar el fin de semana y de noche",
+    "Contratar una consultora externa"
+   ],
+   "answer": 1,
+   "explain": "Gran parte del tiempo de los proyectos se va en esperar decisiones y coordinar, no en producir. Eliminar esa fricción comprime los plazos."
+  },
+  {
+   "type": "tf",
+   "statement": "Al evaluar a alguien para su equipo, el invitado pone la confianza incluso por delante del performance.",
+   "answer": true,
+   "explain": "Dice que mira fit/confianza, luego compromiso y después expertise: con alguien confiable se puede construir a largo plazo, aunque sea menos performante."
+  },
+  {
+   "type": "match",
+   "prompt": "Une cada concepto del episodio con su descripción",
+   "pairs": [
+    [
+     "Bootstrapear",
+     "Financiarse con family & friends en vez de venture capital"
+    ],
+    [
+     "Giver",
+     "Dar y conectar primero, sin esperar algo a cambio"
+    ],
+    [
+     "Noise",
+     "Tiempo del día que no genera delivery ni valor"
+    ],
+    [
+     "Human in the loop",
+     "El criterio y juicio humano que define el problema y evalúa el resultado"
+    ]
+   ]
+  },
+  {
+   "type": "fill",
+   "sentence": "Una de las causas principales por las que las empresas 'explotan' no es el negocio, sino ___.",
+   "options": [
+    "la falta de tecnología",
+    "la sociedad entre socios",
+    "la competencia extranjera",
+    "los impuestos"
+   ],
+   "answer": 1,
+   "explain": "Si falla alguno de los cinco elementos de la sociedad (fit, expertise complementario, riesgos simétricos, drive y ambición), la empresa termina hundiéndose por ahí."
+  },
+  {
+   "type": "order",
+   "prompt": "Ordena los cinco elementos de un buen socio tal como los enumera el invitado",
+   "items": [
+    "Fit: llevarse bien para pasar las buenas y las malas",
+    "Expertise idealmente complementario",
+    "Riesgos relativamente simétricos entre socios",
+    "Drive: energía para levantarse todos los días a empujar",
+    "Ambición relativamente parecida"
+   ],
+   "explain": "Si alguno falta, la sociedad estalla por ahí tarde o temprano, aunque el negocio funcione."
+  },
+  {
+   "type": "mc",
+   "prompt": "¿Qué diferencia, según el episodio, al 'tercer grupo' de empresas frente a la inteligencia artificial?",
+   "options": [
+    "Las que despidieron gente para achicarse y luego contrataron consultores",
+    "Las que tienen dos casos de uso para que el CEO lo cuente en un asado",
+    "Las que se cuestionaron hacer la empresa de nuevo desde cero con IA",
+    "Las que compraron más licencias de software"
+   ],
+   "answer": 2,
+   "explain": "Como con la electricidad, el salto no está en cambiar una máquina por otra, sino en repensar el proceso completo."
+  },
+  {
+   "type": "tf",
+   "statement": "El invitado afirma que levantar capital siempre es mejor que bootstrapear.",
+   "answer": false,
+   "explain": "Dice que ambos caminos son válidos y complejos: levantar capital acelera comercialmente, pero bootstrapear permite mantener control y autonomía."
+  },
+  {
+   "type": "mc",
+   "prompt": "¿Cuál es, según el episodio, 'la mejor inversión que puedes hacer'?",
+   "options": [
+    "Invertir en ti: deporte, sueño, alimentación, aprender cosas nuevas",
+    "Invertir todo en tu propio emprendimiento",
+    "Invertir en acciones de empresas de IA",
+    "Invertir en bienes raíces antes de los 30"
+   ],
+   "answer": 0,
+   "explain": "Estar bien física y emocionalmente reduce factores de riesgo y mejora tu desempeño en todo lo demás, incluido el negocio."
+  }
+ ],
  "x-la-certificacion-que-nadie-tiene-en-chile-y-por-que-la-quier": [
   {
    "type": "concept",

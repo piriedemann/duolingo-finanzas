@@ -3521,5 +3521,41 @@
   ],
   "category": "inversion",
   "confidence": "high"
+ },
+ {
+  "number": 228,
+  "title": "El Bullying puede determinar tu vida | Andrea Henríquez",
+  "guest": null,
+  "date": "2026-12-15",
+  "summary": "Francisco conversa con Andrea Henríquez, fundadora de la fundación Volando en V, sobre el bullying escolar en Chile: cómo distinguirlo de un conflicto o una talla, qué dicen los datos del SIMCE y qué pueden hacer papás, colegios y, sobre todo, los compañeros que observan. El episodio aterriza herramientas concretas (las 4D), el rol del espectador y las consecuencias de largo plazo del bullying en el aprendizaje, el empleo y la sociedad.",
+  "takeaways": [
+   "Para que algo sea bullying tienen que darse dos condiciones: que se repita y se sostenga en el tiempo, y que exista asimetría entre pares (dos contra uno, popularidad, idioma, manejo digital, etc.). Lo que no es bullying igual puede ser grave.",
+   "Si a tu hijo lo están agrediendo, tu primer aliado es el colegio: infórmate del reglamento interno, el plan de gestión de convivencia y el protocolo, y exige saber si se activó y cómo. La denuncia a la Superintendencia es una segunda o tercera medida, lenta y que puede judicializar la solución.",
+   "Hay tres roles —víctima, agresor y espectador— y a todos los niños les va a tocar alguno. El agresor no es un demonio: es un niño que no está pudiendo resolver algo, y hay que hacerlo parar y buscar el problema de fondo.",
+   "El 85% de los casos se detiene en segundos cuando interviene un par; por eso hay que enseñarle al espectador las 4D: defender, denunciar, distraer y dar apoyo, según su personalidad y contexto.",
+   "Mantén canales de comunicación abiertos ANTES de que haya violencia: pregunta abierta y recíproca ('¿cómo te fue?' y cuéntale cómo te fue a ti) y suma preguntas sobre el mundo digital (con quién jugó online, qué vio).",
+   "Al elegir colegio puedes mirar datos objetivos: los IDPS del SIMCE incluyen clima escolar y victimización. Los estudiantes expuestos constantemente a violencia reportan hasta 19 puntos menos en la prueba de lenguaje.",
+   "Bajar la tolerancia a la violencia parte en casa: cómo hablamos de los demás, los sobrenombres y las tallas. Si igual decides mantenerlos, hazte cargo y conversa con tu hijo sobre lo que son."
+  ],
+  "category": "otros",
+  "confidence": "high"
+ },
+ {
+  "number": 229,
+  "title": "Todos emprendemos en algún momento. Es cosa de tiempo",
+  "guest": null,
+  "date": "2026-12-22",
+  "summary": "Conversación con Tomás Gasmuri (ex head de datos de Falabella, hoy fundador de Andes ML) sobre cómo emprender desde Chile con alcance global, construir redes genuinas, usar IA para repensar procesos y decidir entre levantar capital o bootstrapear. La gran idea: tarde o temprano casi todos terminamos emprendiendo, la pregunta es cuándo, y mientras antes te expongas, menor es el costo del riesgo.",
+  "takeaways": [
+   "Enfócate en el 'signal' (lo que realmente genera valor) y reduce el 'noise': el ejemplo de la landing page que iba a tomar 4 días y se hizo en 40 minutos cuando estaban las personas correctas, el poder de decisión y foco total.",
+   "Construye red desde el 'giver': ofrece primero sin esperar nada, conecta personas y atrévete a preguntar; el 'no' ya lo tienes garantizado.",
+   "Para elegir socio revisa 5 elementos: fit, expertise complementario, riesgos simétricos, drive y ambición parecida; muchas empresas mueren por la sociedad, no por el negocio.",
+   "Para formar equipo, prioriza confianza sobre performance, luego compromiso y después expertise; la confianza no se tranza.",
+   "Un profesor de ingeniería calculaba ~3 años por trabajo en 8 trabajos: a los 50 la mitad podría estar fuera del sistema. Por eso conviene exponerse antes al emprendimiento, cuando el riesgo cuesta menos.",
+   "Levantar capital y bootstrapear son caminos válidos y ambos son complejos: bootstrapear da control y tranquilidad, levantar capital acelera comercialmente pero diluye autonomía.",
+   "La mejor inversión es invertir en ti: deporte, sueño, alimentación y relaciones reducen factores de riesgo para que te vaya bien en lo que haces."
+  ],
+  "category": "emprendimiento",
+  "confidence": "high"
  }
 ]
